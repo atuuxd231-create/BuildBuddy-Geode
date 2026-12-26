@@ -1,0 +1,16 @@
+{
+  "geode": "v4.0.0",
+  "gd": {
+    "win": "2.2074",
+    "android": "2.2074"
+  },
+  "id": "atu.buildbuddy",
+  "name": "BuildBuddy AI",
+  "version": "v1.0.0",
+  "developer": "Atu",
+  "description": "In-editor building helper prototype for Geometry Dash.",
+  "tags": [
+    "editor",
+    "utility"
+  ]
+}
